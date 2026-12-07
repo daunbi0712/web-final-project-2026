@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Good쯔! — 오늘도 Good쯔!</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="inner header-inner">
+      <h1 class="logo">
+        <a href="index.html">Good<span class="logo-point">쯔</span>!</a>
+      </h1>
+
+      <nav class="gnb">
+        <button type="button" class="gnb-close" aria-label="메뉴 닫기">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <ul class="gnb-list">
+          <li><a href="#best">전체상품</a></li>
+          <li><a href="#hero">신상품</a></li>
+          <li><a href="#story">브랜드 스토리</a></li>
+          <li><a href="contact.html">문의하기</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-util">
+        <button type="button" class="theme-toggle" aria-label="다크모드 전환">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button type="button" class="menu-toggle" aria-label="메뉴 열기">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div class="dim"></div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="swiper hero-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="images/hero-1.jpg" alt="알록달록한 스티커와 키링 굿즈">
+            <div class="hero-text">
+              <h2 class="hero-title">오늘도 Good쯔!</h2>
+              <p class="hero-desc">일상에 기분 좋음을 더하는 작은 굿즈</p>
+              <a href="#best" class="btn">신상품 보러가기</a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img src="images/hero-2.jpg" alt="책상 위에 놓인 다이어리와 문구 굿즈">
+            <div class="hero-text">
+              <h2 class="hero-title">오늘도 Good쯔!</h2>
+              <p class="hero-desc">다꾸가 즐거워지는 새로운 스티커 도착</p>
+              <a href="#best" class="btn">신상품 보러가기</a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img src="images/hero-3.jpg" alt="에코백과 포스터 굿즈">
+            <div class="hero-text">
+              <h2 class="hero-title">오늘도 Good쯔!</h2>
+              <p class="hero-desc">매일 들고 싶은 에코백과 포스터</p>
+              <a href="#best" class="btn">신상품 보러가기</a>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </section>
+
+    <section class="category section" id="category">
+      <div class="inner">
+        <h2 class="section-title">카테고리</h2>
+        <ul class="category-list">
+          <li>
+            <a href="#best">
+              <span class="category-icon"><i class="fa-solid fa-note-sticky"></i></span>
+              <span class="category-name">스티커</span>
+            </a>
+          </li>
+          <li>
+            <a href="#best">
+              <span class="category-icon"><i class="fa-solid fa-key"></i></span>
+              <span class="category-name">키링</span>
+            </a>
+          </li>
+          <li>
+            <a href="#best">
+              <span class="category-icon"><i class="fa-solid fa-pen"></i></span>
+              <span class="category-name">문구</span>
+            </a>
+          </li>
+          <li>
+            <a href="#best">
+              <span class="category-icon"><i class="fa-solid fa-bag-shopping"></i></span>
+              <span class="category-name">에코백</span>
+            </a>
+          </li>
+          <li>
+            <a href="#best">
+              <span class="category-icon"><i class="fa-solid fa-mobile-screen"></i></span>
+              <span class="category-name">폰케이스</span>
+            </a>
+          </li>
+          <li>
+            <a href="#best">
+              <span class="category-icon"><i class="fa-solid fa-image"></i></span>
+              <span class="category-name">포스터</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="best section" id="best">
+      <div class="inner">
+        <h2 class="section-title">베스트 굿즈</h2>
+        <p class="section-desc">지금 가장 많이 찾는 Good쯔! 굿즈</p>
+
+        <ul class="product-list">
+          <li class="product-card" data-aos="fade-up">
+            <img src="images/product-1.jpg" alt="말랑곰 아크릴 키링">
+            <p class="product-cat">키링</p>
+            <h3 class="product-name">말랑곰 아크릴 키링</h3>
+            <p class="product-price">6,500원</p>
+          </li>
+          <li class="product-card" data-aos="fade-up">
+            <img src="images/product-2.jpg" alt="하루하루 다꾸 스티커 세트">
+            <p class="product-cat">스티커</p>
+            <h3 class="product-name">하루하루 다꾸 스티커 세트</h3>
+            <p class="product-price">4,800원</p>
+          </li>
+          <li class="product-card" data-aos="fade-up">
+            <img src="images/product-3.jpg" alt="몽글구름 떡메모지">
+            <p class="product-cat">문구</p>
+            <h3 class="product-name">몽글구름 떡메모지</h3>
+            <p class="product-price">3,500원</p>
+          </li>
+          <li class="product-card" data-aos="fade-up">
+            <img src="images/product-4.jpg" alt="오늘도 Good쯔 캔버스 에코백">
+            <p class="product-cat">에코백</p>
+            <h3 class="product-name">오늘도 Good쯔 캔버스 에코백</h3>
+            <p class="product-price">15,900원</p>
+          </li>
+          <li class="product-card" data-aos="fade-up">
+            <img src="images/product-5.jpg" alt="체리팡 젤리 케이스">
+            <p class="product-cat">폰케이스</p>
+            <h3 class="product-name">체리팡 젤리 케이스</h3>
+            <p class="product-price">12,000원</p>
+          </li>
+          <li class="product-card" data-aos="fade-up">
+            <img src="images/product-6.jpg" alt="여름방학 A3 포스터">
+            <p class="product-cat">포스터</p>
+            <h3 class="product-name">여름방학 A3 포스터</h3>
+            <p class="product-price">8,000원</p>
+          </li>
+          <li class="product-card" data-aos="fade-up">
+            <img src="images/product-7.jpg" alt="파스텔 마스킹테이프">
+            <p class="product-cat">문구</p>
+            <h3 class="product-name">파스텔 마스킹테이프</h3>
+            <p class="product-price">2,800원</p>
+          </li>
+          <li class="product-card" data-aos="fade-up">
+            <img src="images/product-8.jpg" alt="솜뭉치 인형 키링">
+            <p class="product-cat">키링</p>
+            <h3 class="product-name">솜뭉치 인형 키링</h3>
+            <p class="product-price">9,900원</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="inner story-inner">
+        <div class="story-img" data-aos="fade-right">
+          <img src="images/story.jpg" alt="굿즈가 놓인 작업실 풍경">
+        </div>
+        <div class="story-text" data-aos="fade-left">
+          <p class="story-label">ABOUT Good쯔!</p>
+          <h2 class="section-title">좋은 것(Good)과 굿즈(Goods),<br>그 사이 어딘가</h2>
+          <p>
+            Good쯔!는 매일 쓰는 작은 물건에 기분 좋음을 담는 굿즈샵이에요.
+            다이어리 한 장, 가방에 달린 키링 하나가 하루를 조금 더 즐겁게 만들 수 있다고 믿어요.
+          </p>
+          <a href="#best" class="btn">브랜드 이야기 더보기</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="inner cta-inner">
+        <h2 class="cta-title">우리만의 굿즈, 직접 만들어 볼까요?</h2>
+        <p class="cta-desc">동아리 · 학과 · 행사용 단체 굿즈 제작 문의</p>
+        <a href="contact.html" class="btn">제작 문의하기 <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="inner footer-inner">
+      <p class="logo">Good<span class="logo-point">쯔</span>!</p>
+      <div class="footer-info">
+        <p>상호 Good쯔! · 대표 [이름] · 이메일 hello@goodzz.example</p>
+        <p>운영시간 평일 10:00 – 18:00</p>
+      </div>
+      <ul class="sns-list">
+        <li><a href="#" aria-label="인스타그램"><i class="fa-brands fa-instagram"></i></a></li>
+        <li><a href="#" aria-label="유튜브"><i class="fa-brands fa-youtube"></i></a></li>
+        <li><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></li>
+      </ul>
+      <p class="copyright">© 2026 Good쯔! All rights reserved. (과제용 가상 브랜드)</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="quickview">
+    <div class="modal-box">
+      <button type="button" class="modal-close" aria-label="닫기">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img class="quickview-img" src="" alt="">
+      <p class="quickview-cat"></p>
+      <h3 class="quickview-name"></h3>
+      <p class="quickview-price"></p>
+      <button type="button" class="btn modal-ok">닫기</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
