@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>문의하기 — Good쯔!</title>
 
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
 
@@ -108,24 +109,24 @@
             </select>
           </div>
 
-          <div class="form-row">
+          <div class="form-row wide">
             <label for="date">희망 수령일</label>
             <input type="text" id="date" name="date" placeholder="날짜를 선택해주세요">
           </div>
 
-          <div class="form-row">
+          <div class="form-row wide">
             <label for="message">문의 내용 <span class="required">*</span></label>
             <textarea id="message" name="message" rows="6" placeholder="10자 이상 입력해주세요"></textarea>
             <p class="error-msg" id="message-error"></p>
           </div>
 
-          <div class="form-row">
+          <div class="form-row wide agree-row">
             <input type="checkbox" id="agree" name="agree">
             <label for="agree">개인정보 수집·이용에 동의합니다 <span class="required">*</span></label>
             <p class="error-msg" id="agree-error"></p>
           </div>
 
-          <button type="submit" class="btn">문의 보내기</button>
+          <button type="submit" class="btn submit-btn">문의 보내기</button>
         </form>
       </section>
 
@@ -136,7 +137,7 @@
     <div class="inner footer-inner">
       <p class="logo">Good<span class="logo-point">쯔</span>!</p>
       <div class="footer-info">
-        <p>상호 Good쯔! · 대표 [이름] · 이메일 hello@goodzz.example</p>
+        <p>상호 Good쯔! · 대표 정의림 · 이메일 hello@goodzz.example</p>
         <p>운영시간 평일 10:00 – 18:00</p>
       </div>
       <ul class="sns-list">
@@ -150,6 +151,7 @@
 
   <div class="modal" id="success-modal">
     <div class="modal-box">
+      <i class="fa-regular fa-circle-check success-icon"></i>
       <h3>문의가 접수되었어요!</h3>
       <p>영업일 기준 1~2일 안에<br>이메일로 답변드릴게요.</p>
       <button type="button" class="btn modal-ok">확인</button>

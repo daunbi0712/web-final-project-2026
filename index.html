@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Good쯔! — 오늘도 Good쯔!</title>
 
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
@@ -47,36 +48,38 @@
   <main>
 
     <section class="hero" id="hero">
-      <div class="swiper hero-swiper">
-        <div class="swiper-wrapper">
-          <div class="swiper-slide">
-            <img src="images/hero-1.jpg" alt="알록달록한 스티커와 키링 굿즈">
-            <div class="hero-text">
-              <h2 class="hero-title">오늘도 Good쯔!</h2>
-              <p class="hero-desc">일상에 기분 좋음을 더하는 작은 굿즈</p>
-              <a href="#best" class="btn">신상품 보러가기</a>
+      <div class="inner">
+        <div class="swiper hero-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="images/hero-1.jpg" alt="알록달록한 스티커와 키링 굿즈">
+              <div class="hero-text">
+                <h2 class="hero-title">오늘도 Good쯔!</h2>
+                <p class="hero-desc">일상에 기분 좋음을 더하는 작은 굿즈</p>
+                <a href="#best" class="btn">신상품 보러가기</a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <img src="images/hero-2.jpg" alt="책상 위에 놓인 다이어리와 문구 굿즈">
+              <div class="hero-text">
+                <h2 class="hero-title">오늘도 Good쯔!</h2>
+                <p class="hero-desc">다꾸가 즐거워지는 새로운 스티커 도착</p>
+                <a href="#best" class="btn">신상품 보러가기</a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <img src="images/hero-3.jpg" alt="에코백과 포스터 굿즈">
+              <div class="hero-text">
+                <h2 class="hero-title">오늘도 Good쯔!</h2>
+                <p class="hero-desc">매일 들고 싶은 에코백과 포스터</p>
+                <a href="#best" class="btn">신상품 보러가기</a>
+              </div>
             </div>
           </div>
-          <div class="swiper-slide">
-            <img src="images/hero-2.jpg" alt="책상 위에 놓인 다이어리와 문구 굿즈">
-            <div class="hero-text">
-              <h2 class="hero-title">오늘도 Good쯔!</h2>
-              <p class="hero-desc">다꾸가 즐거워지는 새로운 스티커 도착</p>
-              <a href="#best" class="btn">신상품 보러가기</a>
-            </div>
-          </div>
-          <div class="swiper-slide">
-            <img src="images/hero-3.jpg" alt="에코백과 포스터 굿즈">
-            <div class="hero-text">
-              <h2 class="hero-title">오늘도 Good쯔!</h2>
-              <p class="hero-desc">매일 들고 싶은 에코백과 포스터</p>
-              <a href="#best" class="btn">신상품 보러가기</a>
-            </div>
-          </div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
         </div>
-        <div class="swiper-pagination"></div>
-        <div class="swiper-button-prev"></div>
-        <div class="swiper-button-next"></div>
       </div>
     </section>
 
@@ -200,10 +203,14 @@
     </section>
 
     <section class="cta">
-      <div class="inner cta-inner">
-        <h2 class="cta-title">우리만의 굿즈, 직접 만들어 볼까요?</h2>
-        <p class="cta-desc">동아리 · 학과 · 행사용 단체 굿즈 제작 문의</p>
-        <a href="contact.html" class="btn">제작 문의하기 <i class="fa-solid fa-arrow-right"></i></a>
+      <div class="inner">
+        <div class="cta-box">
+          <div class="cta-text">
+            <h2 class="cta-title">우리만의 굿즈, 직접 만들어 볼까요?</h2>
+            <p class="cta-desc">동아리 · 학과 · 행사용 단체 굿즈 제작 문의</p>
+          </div>
+          <a href="contact.html" class="btn btn-white">제작 문의하기 <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
       </div>
     </section>
 
@@ -213,7 +220,7 @@
     <div class="inner footer-inner">
       <p class="logo">Good<span class="logo-point">쯔</span>!</p>
       <div class="footer-info">
-        <p>상호 Good쯔! · 대표 [이름] · 이메일 hello@goodzz.example</p>
+        <p>상호 Good쯔! · 대표 정의림 · 이메일 hello@goodzz.example</p>
         <p>운영시간 평일 10:00 – 18:00</p>
       </div>
       <ul class="sns-list">
